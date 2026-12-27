@@ -35,14 +35,42 @@
 <p align="center"><b>Team JustCommit (일단커밋) · 프로그래머스 백엔드 단기심화 8기 6팀</b></p>
 
 <p align="center">
-팀 프로젝트 5인 → 4인&nbsp;&nbsp;|&nbsp;&nbsp;세미 2026.09.28 – 10.22&nbsp;&nbsp;|&nbsp;&nbsp;최종 2026.10.28 – 11.20<br>
-<sub>이후 고도화 진행 중</sub>
+팀 프로젝트 5인 → 4인 <br>
+세미 2026.09.28 – 10.22&nbsp;&nbsp;|&nbsp;&nbsp;최종 2026.10.28 – 11.22&nbsp;&nbsp;|&nbsp;&nbsp;후속 고도화 2026.11.24 – 12.03
 </p>
 
 <table align="center">
-<tr><td align="center" width="120"><b>김윤관 (PO)</b></td><td align="center" width="120"><b>김환희</b></td><td align="center" width="120"><b>박지원</b></td><td align="center" width="120"><b>장세미</b></td><td align="center" width="120"><b>박성수</b></td></tr>
-<tr><td align="center" width="120"><a href="https://github.com/gasic37200"><img src="https://github.com/gasic37200.png" width="120" alt="김윤관 (PO)"></a></td><td align="center" width="120"><a href="https://github.com/rlaksl"><img src="https://github.com/rlaksl.png" width="120" alt="김환희"></a></td><td align="center" width="120"><a href="https://github.com/jjuny-won"><img src="https://github.com/jjuny-won.png" width="120" alt="박지원"></a></td><td align="center" width="120"><a href="https://github.com/ssem-i"><img src="https://github.com/ssem-i.png" width="120" alt="장세미"></a></td><td align="center" width="120"><a href="https://github.com/projectsy1105-source"><img src="https://github.com/projectsy1105-source.png" width="120" alt="박성수"></a></td></tr>
-<tr><td align="center" valign="top" width="120">Shipment<br>Notification<br>AWS</td><td align="center" valign="top" width="120">Member<br>Common</td><td align="center" valign="top" width="120">Product<br>AI</td><td align="center" valign="top" width="120">Payment<br>Settlement</td><td align="center" valign="top" width="120">Market (Semi)</td></tr>
+  <tr>
+    <td align="center" width="170"><b>김윤관 (PO)</b></td>
+    <td align="center" width="170"><b>김환희</b></td>
+    <td align="center" width="170"><b>박지원</b></td>
+    <td align="center" width="170"><b>장세미</b></td>
+    <td align="center" width="170"><b>박성수</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="170">
+      <a href="https://github.com/gasic37200"><img src="https://github.com/gasic37200.png" width="170" alt="김윤관 (PO)"></a>
+    </td>
+    <td align="center" width="170">
+      <a href="https://github.com/rlaksl"><img src="https://github.com/rlaksl.png" width="170" alt="김환희"></a>
+    </td>
+    <td align="center" width="170">
+      <a href="https://github.com/jjuny-won"><img src="https://github.com/jjuny-won.png" width="170" alt="박지원"></a>
+    </td>
+    <td align="center" width="170">
+      <a href="https://github.com/ssem-i"><img src="https://github.com/ssem-i.png" width="170" alt="장세미"></a>
+    </td>
+    <td align="center" width="170">
+      <a href="https://github.com/projectsy1105-source"><img src="https://github.com/projectsy1105-source.png" width="170" alt="박성수"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="170">Shipment<br>Notification<br>AWS</td>
+    <td align="center" valign="top" width="170">Member<br>Common</td>
+    <td align="center" valign="top" width="170">Product<br>AI</td>
+    <td align="center" valign="top" width="170">Payment<br>Settlement</td>
+    <td align="center" valign="top" width="170">Market<br><sub>세미&nbsp;프로젝트까지만&nbsp;참여</sub></td>
+  </tr>
 </table>
 
 <details>
